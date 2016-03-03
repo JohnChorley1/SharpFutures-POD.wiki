@@ -10,4 +10,6 @@ Committing to a new full-time team member may be a stretch for small businesses,
 Flexible, adaptive, enthusiastic and on-call to meet your business needs, SharpFutures POD provides a unique support service for creative digital businesses, while helping to identify and bring through new talent in the creative digital sector. Nurturing and supporting the organic development of individuals and businesses on both sides of the employer / employee divide, SharpFutures POD provides much-needed support when and where it really makes a difference.
 
 ## What is this app?  
-This is an app that is designed to help SharpFutures and their clients to book out POD members to work for them on a temporary basis.  The current booking system is assaulted by tons of paperwork, this app will solve that problem. Not only will it remove most of the paper work, it will also make it easier in terms of communication between SharpFutures, their clients and POD Members.
+The current booking scheme isn't efficient due to the sheer amount of paper work and phone calls involved. Not only is this wasteful, but paper work can easily get lost especially if its a busy day. 
+
+The app aims to get around all of these issues by automating and streamlining the current system and removing most (if not all) of the paper work.
